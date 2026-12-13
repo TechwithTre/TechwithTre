@@ -29,30 +29,30 @@ Okta engineering · Authentication and federation · Application security
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/TechwTre/Okta-MFA-SSO">Okta SSO &amp; MFA</a></h3>
+<h3><a href="https://github.com/TechwithTre/Okta-MFA-SSO">Okta SSO &amp; MFA</a></h3>
 <p>Consistent application access with practical sign-in controls. Centralize SSO, scope assignments, validate MFA policies, and test provisioning/deprovisioning separately.</p>
 <p><code>onboarding</code> <code>policy evaluation</code> <code>lifecycle controls</code> <code>rollback planning</code></p>
-<a href="https://github.com/TechwTre/Okta-MFA-SSO#validation-matrix">View test plan →</a>
+<a href="https://github.com/TechwithTre/Okta-MFA-SSO#validation-matrix">View test plan →</a>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/TechwTre/ID-Federation-SSO">Identity Federation &amp; SSO</a></h3>
+<h3><a href="https://github.com/TechwithTre/ID-Federation-SSO">Identity Federation &amp; SSO</a></h3>
 <p>Diagnose access outages through explicit trust configuration: issuer, audience, endpoints, certificates, attributes, and request correlation. Separate SAML federation, OIDC sign-in, and service authorization.</p>
 <p><code>SAML trust</code> <code>OIDC flows</code> <code>certificate dependencies</code> <code>troubleshooting</code></p>
-<a href="https://github.com/TechwTre/ID-Federation-SSO#validation-matrix">View test plan →</a>
+<a href="https://github.com/TechwithTre/ID-Federation-SSO#validation-matrix">View test plan →</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/TechwTre/Passwordless-Auth">Passwordless Authentication</a></h3>
+<h3><a href="https://github.com/TechwithTre/Passwordless-Auth">Passwordless Authentication</a></h3>
 <p>Reduce credential-phishing exposure while preserving usable enrollment and recovery. Evaluate FIDO2/WebAuthn, user verification, lost-device recovery, and enrollment controls against application assurance needs.</p>
 <p><code>WebAuthn</code> <code>recovery paths</code> <code>authentication assurance</code> <code>passwordless vs. phishing resistance</code></p>
-<a href="https://github.com/TechwTre/Passwordless-Auth#validation-matrix">View test plan →</a>
+<a href="https://github.com/TechwithTre/Passwordless-Auth#validation-matrix">View test plan →</a>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/TechwTre/OAuth2-OpenID-Connect">OAuth 2.0 &amp; OpenID Connect</a></h3>
+<h3><a href="https://github.com/TechwithTre/OAuth2-OpenID-Connect">OAuth 2.0 &amp; OpenID Connect</a></h3>
 <p>Protect sign-in and token handling across client, identity provider, and API boundaries. Use Authorization Code with PKCE through maintained libraries; test invalid redirects, expired tokens, and incorrect audiences.</p>
 <p><code>OAuth 2.0</code> <code>OIDC</code> <code>PKCE</code> <code>token validation</code> <code>negative testing</code></p>
-<a href="https://github.com/TechwTre/OAuth2-OpenID-Connect#validation-matrix">View test plan →</a>
+<a href="https://github.com/TechwithTre/OAuth2-OpenID-Connect#validation-matrix">View test plan →</a>
 </td>
 </tr>
 </table>
